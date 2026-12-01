@@ -3,7 +3,7 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-11-30T05:43:11-06:00",
+  "checked_at": "2026-11-30T20:19:21-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
  "outages": [
@@ -27,7 +27,7 @@
    "ingested_at": "2026-11-30T05:43:11-06:00",
    "raw_text": "Load Center: San Pedro\r\nFeeder: 3\r\nZone: 4\r\nAreas to be affected: the portion of San Pedro from Manuel Heredia Subdivision to the northern end of the island.\r\nOutage type: Scheduled.  \r\nPurpose of outage: BEL to energize newly built power lines to connect Customer in the area.",
    "first_seen": "2026-11-30T05:43:11-06:00",
-   "last_seen": "2026-11-30T05:43:11-06:00"
+   "last_seen": "2026-11-30T20:19:21-06:00"
   }
  ]
 }
