@@ -3,32 +3,10 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-12-05T13:19:02-06:00",
+  "checked_at": "2026-12-05T19:44:05-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
  "outages": [
-  {
-   "id": "73e06aa44b67",
-   "type": "unscheduled",
-   "status": "active",
-   "district": "Portion Stann Creek District, Rural",
-   "load_center": "Mullins River",
-   "feeder": "1",
-   "zone": "ALL",
-   "area_ids": [],
-   "date": "2026-12-05",
-   "start": "11:41",
-   "end": "15:00",
-   "timezone": "America/Belize",
-   "tentative": false,
-   "purpose": "BEL dispatched to investigate the cause of an unplanned power outage to restore power supply as soon as possible",
-   "source_url": "https://www.bel.com.bz/PowerUpdates/",
-   "published_at": null,
-   "ingested_at": "2026-12-05T13:19:02-06:00",
-   "raw_text": "Load Center: Mullins River \r\nFeeder: 1 \r\n Zone: All \r\nAreas to be affected: Mullins River, Gales Point Manatee and portion Coastal Road. \r\nOutage type: Unscheduled.   \r\nPurpose of outage: BEL dispatched to investigate the cause of an unplanned power outage to restore power supply as soon as possible.",
-   "first_seen": "2026-12-05T13:19:02-06:00",
-   "last_seen": "2026-12-05T13:19:02-06:00"
-  },
   {
    "id": "602995fd3f67",
    "type": "planned",
@@ -49,7 +27,31 @@
    "ingested_at": "2026-12-03T12:51:26-06:00",
    "raw_text": "Load Center: West.\r\nFeeder: 1.\r\n Zone: 1.\r\nAreas to be affected: portion of George Price Highway from the Bourdon Canal Bridge to Western Paradise including 8 Miles Community.\r\nOutage type: Planned\r\nPurpose of outage: Outage necessary for construction of new bridge at Bourdon Canal.",
    "first_seen": "2026-12-03T12:51:26-06:00",
-   "last_seen": "2026-12-05T13:19:02-06:00"
+   "last_seen": "2026-12-05T19:44:05-06:00"
+  },
+  {
+   "id": "746560035c08",
+   "type": "planned",
+   "status": "announced",
+   "district": "Portion of Stann Creek District, Rural",
+   "load_center": "Independence",
+   "feeder": "3",
+   "zone": "2 (portion)",
+   "area_ids": [
+    "gn-3581710"
+   ],
+   "date": "2026-12-08",
+   "start": "08:00",
+   "end": "11:30",
+   "timezone": "America/Belize",
+   "tentative": false,
+   "purpose": "BEL to energize newly built power lines to connect Customers in the area",
+   "source_url": "https://www.bel.com.bz/PowerUpdates/",
+   "published_at": null,
+   "ingested_at": "2026-12-05T19:44:05-06:00",
+   "raw_text": "Load Center: Independence.\r\nFeeder: 3.\r\n Zone: 2 (portion).\r\nAreas to be affected: Maya Mopan Village\r\nOutage type: Planned\r\nPurpose of outage: BEL to energize newly built power lines to connect Customers in the area.",
+   "first_seen": "2026-12-05T19:44:05-06:00",
+   "last_seen": "2026-12-05T19:44:05-06:00"
   }
  ]
 }

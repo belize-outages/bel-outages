@@ -2,8 +2,8 @@
  "meta": {
   "schema_version": 1,
   "what": "Every BEL notice this scraper has seen finish, kept as evidence of which areas sit on which feeder. Append-only; nothing is removed.",
-  "updated": "2026-12-05T13:19:02-06:00",
-  "count": 66
+  "updated": "2026-12-05T19:44:05-06:00",
+  "count": 67
  },
  "notices": [
   {
@@ -1263,6 +1263,22 @@
    "raw_text": "Load Center: San Pedro\r\nFeeder: 3\r\nZone: 4\r\nAreas to be affected: the portion of San Pedro from Manuel Heredia Subdivision to the northern end of the island.\r\nOutage type: Scheduled.  \r\nPurpose of outage: BEL to energize newly built power lines to connect Customer in the area.",
    "first_seen": "2026-11-30T05:43:11-06:00",
    "last_seen": "2026-12-05T04:48:48-06:00"
+  },
+  {
+   "id": "73e06aa44b67",
+   "type": "unscheduled",
+   "district": "Portion Stann Creek District, Rural",
+   "load_center": "Mullins River",
+   "feeder": "1",
+   "zone": "ALL",
+   "area_ids": [],
+   "date": "2026-12-05",
+   "start": "11:41",
+   "end": "15:00",
+   "purpose": "BEL dispatched to investigate the cause of an unplanned power outage to restore power supply as soon as possible",
+   "raw_text": "Load Center: Mullins River \r\nFeeder: 1 \r\n Zone: All \r\nAreas to be affected: Mullins River, Gales Point Manatee and portion Coastal Road. \r\nOutage type: Unscheduled.   \r\nPurpose of outage: BEL dispatched to investigate the cause of an unplanned power outage to restore power supply as soon as possible.",
+   "first_seen": "2026-12-05T13:19:02-06:00",
+   "last_seen": "2026-12-05T13:19:02-06:00"
   }
  ]
 }
