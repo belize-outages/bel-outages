@@ -3,32 +3,10 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-12-06T04:28:33-06:00",
+  "checked_at": "2026-12-06T13:19:56-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
  "outages": [
-  {
-   "id": "602995fd3f67",
-   "type": "planned",
-   "status": "announced",
-   "district": "Portion of Belize District, Rural",
-   "load_center": "West",
-   "feeder": "1",
-   "zone": "1",
-   "area_ids": [],
-   "date": "2026-12-06",
-   "start": "08:00",
-   "end": "08:15",
-   "timezone": "America/Belize",
-   "tentative": false,
-   "purpose": "Outage necessary for construction of new bridge at Bourdon Canal",
-   "source_url": "https://www.bel.com.bz/PowerUpdates/",
-   "published_at": null,
-   "ingested_at": "2026-12-03T12:51:26-06:00",
-   "raw_text": "Load Center: West.\r\nFeeder: 1.\r\n Zone: 1.\r\nAreas to be affected: portion of George Price Highway from the Bourdon Canal Bridge to Western Paradise including 8 Miles Community.\r\nOutage type: Planned\r\nPurpose of outage: Outage necessary for construction of new bridge at Bourdon Canal.",
-   "first_seen": "2026-12-03T12:51:26-06:00",
-   "last_seen": "2026-12-06T04:28:33-06:00"
-  },
   {
    "id": "746560035c08",
    "type": "planned",
@@ -51,7 +29,7 @@
    "ingested_at": "2026-12-05T19:44:05-06:00",
    "raw_text": "Load Center: Independence.\r\nFeeder: 3.\r\n Zone: 2 (portion).\r\nAreas to be affected: Maya Mopan Village\r\nOutage type: Planned\r\nPurpose of outage: BEL to energize newly built power lines to connect Customers in the area.",
    "first_seen": "2026-12-05T19:44:05-06:00",
-   "last_seen": "2026-12-06T04:28:33-06:00"
+   "last_seen": "2026-12-06T13:19:56-06:00"
   }
  ]
 }

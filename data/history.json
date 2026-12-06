@@ -2,8 +2,8 @@
  "meta": {
   "schema_version": 1,
   "what": "Every BEL notice this scraper has seen finish, kept as evidence of which areas sit on which feeder. Append-only; nothing is removed.",
-  "updated": "2026-12-05T19:44:05-06:00",
-  "count": 67
+  "updated": "2026-12-06T13:19:56-06:00",
+  "count": 68
  },
  "notices": [
   {
@@ -1279,6 +1279,22 @@
    "raw_text": "Load Center: Mullins River \r\nFeeder: 1 \r\n Zone: All \r\nAreas to be affected: Mullins River, Gales Point Manatee and portion Coastal Road. \r\nOutage type: Unscheduled.   \r\nPurpose of outage: BEL dispatched to investigate the cause of an unplanned power outage to restore power supply as soon as possible.",
    "first_seen": "2026-12-05T13:19:02-06:00",
    "last_seen": "2026-12-05T13:19:02-06:00"
+  },
+  {
+   "id": "602995fd3f67",
+   "type": "planned",
+   "district": "Portion of Belize District, Rural",
+   "load_center": "West",
+   "feeder": "1",
+   "zone": "1",
+   "area_ids": [],
+   "date": "2026-12-06",
+   "start": "08:00",
+   "end": "08:15",
+   "purpose": "Outage necessary for construction of new bridge at Bourdon Canal",
+   "raw_text": "Load Center: West.\r\nFeeder: 1.\r\n Zone: 1.\r\nAreas to be affected: portion of George Price Highway from the Bourdon Canal Bridge to Western Paradise including 8 Miles Community.\r\nOutage type: Planned\r\nPurpose of outage: Outage necessary for construction of new bridge at Bourdon Canal.",
+   "first_seen": "2026-12-03T12:51:26-06:00",
+   "last_seen": "2026-12-06T04:28:33-06:00"
   }
  ]
 }
