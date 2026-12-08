@@ -3,7 +3,7 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-12-07T20:09:33-06:00",
+  "checked_at": "2026-12-08T07:20:17-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
  "outages": [
@@ -29,7 +29,7 @@
    "ingested_at": "2026-12-05T19:44:05-06:00",
    "raw_text": "Load Center: Independence.\r\nFeeder: 3.\r\n Zone: 2 (portion).\r\nAreas to be affected: Maya Mopan Village\r\nOutage type: Planned\r\nPurpose of outage: BEL to energize newly built power lines to connect Customers in the area.",
    "first_seen": "2026-12-05T19:44:05-06:00",
-   "last_seen": "2026-12-07T20:09:33-06:00"
+   "last_seen": "2026-12-08T07:20:17-06:00"
   }
  ]
 }
