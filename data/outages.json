@@ -3,14 +3,36 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-12-08T07:20:17-06:00",
+  "checked_at": "2026-12-08T18:47:36-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
  "outages": [
   {
+   "id": "506f777752b5",
+   "type": "unscheduled",
+   "status": "restored",
+   "district": "Portion of Orange Walk District",
+   "load_center": "Orange Walk",
+   "feeder": "1",
+   "zone": "All. Areas affected: portion of Orange Walk Town that includes Pasadita area to Audinet Alley, Blue Creek Street to Liberty Avenue, Palmar Boundary Road; areas along the Philip Goldson Highway to San Jose Palmar, Chan Pine Ridge, Tower Hill, Guinea Grass, Carmelita, Santa Marta and surrounding areas",
+   "area_ids": [],
+   "date": "2026-12-08",
+   "start": "08:00",
+   "end": "16:30",
+   "timezone": "America/Belize",
+   "tentative": false,
+   "purpose": "BEL to conduct system upgrade to improve the power supply in the area",
+   "source_url": "https://www.bel.com.bz/PowerUpdates/",
+   "published_at": null,
+   "ingested_at": "2026-12-08T18:47:36-06:00",
+   "raw_text": "Load Center: Orange Walk.\r\nFeeder: 1.\r\nZone: All.\r\nAreas affected: portion of Orange Walk Town that includes Pasadita area to Audinet Alley, Blue Creek Street to Liberty Avenue, Palmar Boundary Road; areas along the Philip Goldson Highway to San Jose Palmar, Chan Pine Ridge, Tower Hill, Guinea Grass, Carmelita, Santa Marta and surrounding areas.\r\nOutage type: Emergency.  \r\nPurpose of outage:  BEL to conduct system upgrade to improve the power supply in the area.",
+   "first_seen": "2026-12-08T18:47:36-06:00",
+   "last_seen": "2026-12-08T18:47:36-06:00"
+  },
+  {
    "id": "746560035c08",
    "type": "planned",
-   "status": "announced",
+   "status": "restored",
    "district": "Portion of Stann Creek District, Rural",
    "load_center": "Independence",
    "feeder": "3",
@@ -29,7 +51,7 @@
    "ingested_at": "2026-12-05T19:44:05-06:00",
    "raw_text": "Load Center: Independence.\r\nFeeder: 3.\r\n Zone: 2 (portion).\r\nAreas to be affected: Maya Mopan Village\r\nOutage type: Planned\r\nPurpose of outage: BEL to energize newly built power lines to connect Customers in the area.",
    "first_seen": "2026-12-05T19:44:05-06:00",
-   "last_seen": "2026-12-08T07:20:17-06:00"
+   "last_seen": "2026-12-08T18:47:36-06:00"
   }
  ]
 }
