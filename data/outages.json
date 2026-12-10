@@ -3,8 +3,53 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-12-09T06:51:40-06:00",
+  "checked_at": "2026-12-09T22:13:55-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
- "outages": []
+ "outages": [
+  {
+   "id": "9ca069dc18ee",
+   "type": "unscheduled",
+   "status": "restored",
+   "district": "Portion Corozal District, Rural",
+   "load_center": "Corozal",
+   "feeder": "6",
+   "zone": "4(portion). Areas affected: Portion of Corozal which includes Aventura, Libertad, Estrella, and Santa Cruz",
+   "area_ids": [],
+   "date": "2026-12-09",
+   "start": "14:20",
+   "end": "15:30",
+   "timezone": "America/Belize",
+   "tentative": false,
+   "purpose": "BEL to conduct urgent repairs to electrical equipment to improve the reliability of power supply to Customers in the area",
+   "source_url": "https://www.bel.com.bz/PowerUpdates/",
+   "published_at": null,
+   "ingested_at": "2026-12-09T22:13:55-06:00",
+   "raw_text": "Load Center: Corozal.\r\nFeeder: 6.\r\nZone: 4(portion).\r\nAreas affected: Portion of Corozal which includes Aventura, Libertad, Estrella, and Santa Cruz.\r\nOutage type: Emergency.  \r\nPurpose of outage:  BEL to conduct urgent repairs to electrical equipment to improve the reliability of power supply to Customers in the area.",
+   "first_seen": "2026-12-09T22:13:55-06:00",
+   "last_seen": "2026-12-09T22:13:55-06:00"
+  },
+  {
+   "id": "0b123a94b852",
+   "type": "planned",
+   "status": "announced",
+   "district": "Portion of San Pedro, Ambergris Caye",
+   "load_center": "San Pedro",
+   "feeder": "3",
+   "zone": "3",
+   "area_ids": [],
+   "date": "2026-12-12",
+   "start": "08:00",
+   "end": "10:00",
+   "timezone": "America/Belize",
+   "tentative": false,
+   "purpose": "BEL to install utility pole for connection of customer",
+   "source_url": "https://www.bel.com.bz/PowerUpdates/",
+   "published_at": null,
+   "ingested_at": "2026-12-09T22:13:55-06:00",
+   "raw_text": "Load Center: San Pedro.\r\nFeeder: 3.\r\nZone: 3.\r\nAreas to be affected: the portion of San Pedro from Mata Grande Substation to the northern end of the island.\r\nOutage type: Scheduled.  \r\nPurpose of outage: BEL to install utility pole for connection of customer.",
+   "first_seen": "2026-12-09T22:13:55-06:00",
+   "last_seen": "2026-12-09T22:13:55-06:00"
+  }
+ ]
 }
