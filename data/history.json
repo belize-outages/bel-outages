@@ -2,8 +2,8 @@
  "meta": {
   "schema_version": 1,
   "what": "Every BEL notice this scraper has seen finish, kept as evidence of which areas sit on which feeder. Append-only; nothing is removed.",
-  "updated": "2026-12-09T06:51:40-06:00",
-  "count": 70
+  "updated": "2026-12-10T13:50:46-06:00",
+  "count": 71
  },
  "notices": [
   {
@@ -1329,6 +1329,22 @@
    "raw_text": "Load Center: Independence.\r\nFeeder: 3.\r\n Zone: 2 (portion).\r\nAreas to be affected: Maya Mopan Village\r\nOutage type: Planned\r\nPurpose of outage: BEL to energize newly built power lines to connect Customers in the area.",
    "first_seen": "2026-12-05T19:44:05-06:00",
    "last_seen": "2026-12-08T18:47:36-06:00"
+  },
+  {
+   "id": "9ca069dc18ee",
+   "type": "unscheduled",
+   "district": "Portion Corozal District, Rural",
+   "load_center": "Corozal",
+   "feeder": "6",
+   "zone": "4(portion). Areas affected: Portion of Corozal which includes Aventura, Libertad, Estrella, and Santa Cruz",
+   "area_ids": [],
+   "date": "2026-12-09",
+   "start": "14:20",
+   "end": "15:30",
+   "purpose": "BEL to conduct urgent repairs to electrical equipment to improve the reliability of power supply to Customers in the area",
+   "raw_text": "Load Center: Corozal.\r\nFeeder: 6.\r\nZone: 4(portion).\r\nAreas affected: Portion of Corozal which includes Aventura, Libertad, Estrella, and Santa Cruz.\r\nOutage type: Emergency.  \r\nPurpose of outage:  BEL to conduct urgent repairs to electrical equipment to improve the reliability of power supply to Customers in the area.",
+   "first_seen": "2026-12-09T22:13:55-06:00",
+   "last_seen": "2026-12-09T22:13:55-06:00"
   }
  ]
 }
