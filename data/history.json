@@ -2,8 +2,8 @@
  "meta": {
   "schema_version": 1,
   "what": "Every BEL notice this scraper has seen finish, kept as evidence of which areas sit on which feeder. Append-only; nothing is removed.",
-  "updated": "2026-12-10T13:50:46-06:00",
-  "count": 71
+  "updated": "2026-12-12T13:51:00-06:00",
+  "count": 72
  },
  "notices": [
   {
@@ -1345,6 +1345,22 @@
    "raw_text": "Load Center: Corozal.\r\nFeeder: 6.\r\nZone: 4(portion).\r\nAreas affected: Portion of Corozal which includes Aventura, Libertad, Estrella, and Santa Cruz.\r\nOutage type: Emergency.  \r\nPurpose of outage:  BEL to conduct urgent repairs to electrical equipment to improve the reliability of power supply to Customers in the area.",
    "first_seen": "2026-12-09T22:13:55-06:00",
    "last_seen": "2026-12-09T22:13:55-06:00"
+  },
+  {
+   "id": "8d6584c805b1",
+   "type": "unscheduled",
+   "district": "Portion of Dangriga Town",
+   "load_center": "Dangriga",
+   "feeder": "1",
+   "zone": "5 (portion). Areas affected: portion Dangriga Town which includes Hummingbird Highway between Nurse Lottie Lambey Street and Ecumenical Drive, portion of Isla Road, Alonzo Gonzalez Street, Ecumenical Drive, Church Street, Citron Street, Commerce Street, Dr. Arlie Petters Street, Market Square, Roquilio Street, Pen Road, Benguche area, 1st Street, Melinda Road from Ghan’s Avenue to Melinda Farms, and Wagierale area",
+   "area_ids": [],
+   "date": "2026-12-11",
+   "start": "21:15",
+   "end": "23:00",
+   "purpose": "BEL to conduct urgent repairs to burnt utility pole carrying high voltage powerlines",
+   "raw_text": "Load Center: Dangriga.\r\nFeeder: 1.\r\nZone: 5 (portion).\r\nAreas affected: portion Dangriga Town which includes Hummingbird Highway between Nurse Lottie Lambey Street and Ecumenical Drive, portion of Isla Road, Alonzo Gonzalez Street, Ecumenical Drive, Church Street, Citron Street, Commerce Street, Dr. Arlie Petters Street, Market Square, Roquilio Street, Pen Road, Benguche area, 1st Street, Melinda Road from Ghan’s Avenue to Melinda Farms, and Wagierale area. \r\nOutage type: Emergency.  \r\nPurpose of outage:  BEL to conduct urgent repairs to burnt utility pole carrying high voltage powerlines.",
+   "first_seen": "2026-12-11T22:16:15-06:00",
+   "last_seen": "2026-12-11T22:16:15-06:00"
   }
  ]
 }
