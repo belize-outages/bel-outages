@@ -2,8 +2,8 @@
  "meta": {
   "schema_version": 1,
   "what": "Every BEL notice this scraper has seen finish, kept as evidence of which areas sit on which feeder. Append-only; nothing is removed.",
-  "updated": "2026-12-12T13:51:00-06:00",
-  "count": 72
+  "updated": "2026-12-13T02:39:47-06:00",
+  "count": 73
  },
  "notices": [
   {
@@ -1361,6 +1361,22 @@
    "raw_text": "Load Center: Dangriga.\r\nFeeder: 1.\r\nZone: 5 (portion).\r\nAreas affected: portion Dangriga Town which includes Hummingbird Highway between Nurse Lottie Lambey Street and Ecumenical Drive, portion of Isla Road, Alonzo Gonzalez Street, Ecumenical Drive, Church Street, Citron Street, Commerce Street, Dr. Arlie Petters Street, Market Square, Roquilio Street, Pen Road, Benguche area, 1st Street, Melinda Road from Ghan’s Avenue to Melinda Farms, and Wagierale area. \r\nOutage type: Emergency.  \r\nPurpose of outage:  BEL to conduct urgent repairs to burnt utility pole carrying high voltage powerlines.",
    "first_seen": "2026-12-11T22:16:15-06:00",
    "last_seen": "2026-12-11T22:16:15-06:00"
+  },
+  {
+   "id": "0b123a94b852",
+   "type": "planned",
+   "district": "Portion of San Pedro, Ambergris Caye",
+   "load_center": "San Pedro",
+   "feeder": "3",
+   "zone": "3",
+   "area_ids": [],
+   "date": "2026-12-12",
+   "start": "08:00",
+   "end": "10:00",
+   "purpose": "BEL to install utility pole for connection of customer",
+   "raw_text": "Load Center: San Pedro.\r\nFeeder: 3.\r\nZone: 3.\r\nAreas to be affected: the portion of San Pedro from Mata Grande Substation to the northern end of the island.\r\nOutage type: Scheduled.  \r\nPurpose of outage: BEL to install utility pole for connection of customer.",
+   "first_seen": "2026-12-09T22:13:55-06:00",
+   "last_seen": "2026-12-12T13:51:00-06:00"
   }
  ]
 }
