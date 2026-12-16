@@ -3,8 +3,31 @@
   "schema_version": 1,
   "source_url": "https://www.bel.com.bz/PowerUpdates/",
   "timezone": "America/Belize",
-  "checked_at": "2026-12-15T06:44:21-06:00",
+  "checked_at": "2026-12-16T00:36:51-06:00",
   "note": "Times are Belize local exactly as BEL printed them. 'ALL' for feeder or zone is a real value, not missing data."
  },
- "outages": []
+ "outages": [
+  {
+   "id": "21807e5a562f",
+   "type": "planned",
+   "status": "announced",
+   "district": "Portion of Ladyville, Belize District",
+   "load_center": "Ladyville",
+   "feeder": "1 & 2",
+   "zone": "1 & 1",
+   "area_ids": [],
+   "date": "2026-12-18",
+   "start": "08:00",
+   "end": "14:00",
+   "timezone": "America/Belize",
+   "tentative": false,
+   "purpose": "BEL to replace high voltage power lines on Egbert Quilter Avenue",
+   "source_url": "https://www.bel.com.bz/PowerUpdates/",
+   "published_at": null,
+   "ingested_at": "2026-12-16T00:36:51-06:00",
+   "raw_text": "Load Center: Ladyville\r\nFeeder: 1 & 2.\r\nZone: 1 & 1.\r\nAreas to be affected: Egbert Quilter Avenue, portion Myrtle Wade Crescent, Samuel Gray Street, and Jackson Lane. \r\nOutage type: Scheduled.  \r\nPurpose of outage: BEL to replace high voltage power lines on Egbert Quilter Avenue.",
+   "first_seen": "2026-12-16T00:36:51-06:00",
+   "last_seen": "2026-12-16T00:36:51-06:00"
+  }
+ ]
 }
