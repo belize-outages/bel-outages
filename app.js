@@ -56,6 +56,26 @@
     var then = new Date(iso.length <= 19 ? iso + "-06:00" : iso);
     return (Date.now() - then.getTime()) / 3600000;
   }
+  /* "December 22, 2026 at 4:03 PM", always Belize time wherever it is read. */
+  function stamp(iso) {
+    if (!iso) return "an unknown time";
+    var t = new Date(iso.length <= 19 ? iso + "-06:00" : iso);
+    if (isNaN(t.getTime())) return "an unknown time";
+    return t.toLocaleDateString("en-US", { timeZone: "America/Belize",
+      year: "numeric", month: "long", day: "numeric" }) + " at " +
+      t.toLocaleTimeString("en-US", { timeZone: "America/Belize",
+      hour: "numeric", minute: "2-digit" });
+  }
+  /* Old data cannot say that nothing is off. Past 12 hours, every "nothing
+     listed" answer is replaced with this, so nobody reads silence as safe. */
+  function isStale() { return !(hoursSince(BEL.generated) <= 12); }
+  function unlessStale(html) {
+    if (!isStale()) return html;
+    return '<p class="status clear">No current data</p>' +
+      '<p class="sub">This site last checked BEL on ' + esc(stamp(BEL.generated)) +
+      '. Check <a href="' + esc(BEL.source_url) + '" rel="noopener">bel.com.bz</a>' +
+      " for outages now.</p>";
+  }
 
   /* ------------------------------------------------------- outage → feeder */
   function slug(s) {
@@ -816,12 +836,12 @@
         '<p class="sub">' + lsLive + " tentative load-shedding slot" +
         (lsLive === 1 ? "" : "s") + " listed. BEL changes these at short notice.</p>";
     } else if (live.length) {
-      head = '<p class="status clear">Nothing off right now</p>' +
+      head = unlessStale('<p class="status clear">Nothing off right now</p>' +
         '<p class="sub">' + live.length + " scheduled outage" +
-        (live.length === 1 ? "" : "s") + " ahead.</p>";
+        (live.length === 1 ? "" : "s") + " ahead.</p>");
     } else {
-      head = '<p class="status clear">Nothing listed</p>' +
-        '<p class="sub">BEL has no outages on its page right now.</p>';
+      head = unlessStale('<p class="status clear">Nothing listed</p>' +
+        '<p class="sub">BEL has no outages on its page right now.</p>');
     }
 
     var cards = live.map(function (o) {
@@ -879,7 +899,7 @@
 
     var body = list.length
       ? list.map(outageBlock).join('<hr class="sep">')
-      : '<p class="status clear">No outage listed</p><p class="sub">Nothing on BEL\'s page for this feeder right now.</p>';
+      : unlessStale('<p class="status clear">No outage listed</p><p class="sub">Nothing on BEL\'s page for this feeder right now.</p>');
 
     var caveat = f.trunc
       ? '<p class="caveat">BEL\'s published area list for this feeder is partial, so this shape is smaller than the real service area.</p>'
@@ -917,8 +937,8 @@
 
     if (!list.length) {
       openSheet(head +
-        '<p class="status clear">No outage listed for this area</p>' +
-        '<p class="sub">Nothing on BEL\'s page that names ' + esc(a.n) + " or its feeder.</p>" +
+        unlessStale('<p class="status clear">No outage listed for this area</p>' +
+        '<p class="sub">Nothing on BEL\'s page that names ' + esc(a.n) + " or its feeder.</p>") +
         (fids.length ? '<p class="caveat">Seen on: ' + esc(fids.map(function (i) {
           var f = feederById[i]; return f ? feederLabel(f) : i;
         }).join(", ")) + ".</p>" : ""), { back: 1 });
@@ -967,9 +987,9 @@
 
     if (!list.length) {
       openSheet(head +
-        '<p class="status clear">Nothing listed for ' + esc(lc.n) + "</p>" +
+        unlessStale('<p class="status clear">Nothing listed for ' + esc(lc.n) + "</p>" +
         '<p class="sub">BEL has nothing on its page for any ' + esc(lc.n) +
-        " feeder right now.</p>" +
+        " feeder right now.</p>") +
         '<p class="caveat">BEL does not publish which feeder serves which street, ' +
         "so this answers for " + esc(lc.n) + " as a whole.</p>", { back: 1 });
       return;
@@ -1287,8 +1307,8 @@
     $("legendBtn").setAttribute("aria-expanded", open ? "true" : "false");
   };
 
-  if (hoursSince(BEL.generated) > 12) {
-    $("staleWhen").textContent = "Last checked " + ago(BEL.generated) + ".";
+  if (isStale()) {
+    $("staleWhen").textContent = "Last updated " + stamp(BEL.generated) + ".";
     $("stale").hidden = false;
     /* The banner wraps to two or three lines on a narrow screen, and a fixed
        offset left it sitting on top of the search box. Measure it instead. */
@@ -1301,6 +1321,10 @@
     if (!b || b.hidden) return;
     var h = Math.ceil(b.getBoundingClientRect().height);
     $("app").style.setProperty("--banner-h", h + "px");
+    /* On a wide screen the panel runs to the top of the page, so the banner
+       covered its first heading. */
+    $("sheet").style.paddingTop =
+      window.matchMedia("(min-width:760px)").matches ? h + "px" : "";
   }
   $("staleLink").href = BEL.source_url;
 
